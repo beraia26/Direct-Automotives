@@ -1,0 +1,399 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0b0b0b;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+header {
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0b0b0b;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff7629;
+}
+
+.contact-btn,
+.hero-btn {
+    display: inline-block;
+    background-color: #ff7629;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.contact-btn:hover,
+.hero-btn:hover {
+    background-color: #d95713;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.8)),
+        url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    font-size: 19px;
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+/* BEST DEALS */
+
+.deals {
+    padding: 90px 6%;
+    background-color: #111111;
+    text-align: center;
+}
+
+.section-title h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+}
+
+.section-title p {
+    color: #aaaaaa;
+    margin-bottom: 50px;
+}
+
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.car-card {
+    background-color: #1b1b1b;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.car-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.car-card h3 {
+    margin: 18px 0 10px;
+}
+
+.car-card p {
+    color: #aaaaaa;
+    margin-bottom: 15px;
+}
+
+.car-card h4 {
+    color: #ff7629;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.car-card a {
+    display: inline-block;
+    color: white;
+    background-color: #ff7629;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+@media (max-width: 768px) {
+    .car-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* ABOUT SECTION */
+
+.about {
+    padding: 100px 6%;
+    background-color: #0b0b0b;
+    text-align: center;
+}
+
+.about-content h2 {
+    font-size: 36px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.about-content > p {
+    max-width: 750px;
+    margin: 0 auto 55px;
+    color: #aaaaaa;
+    line-height: 1.8;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.about-features div {
+    background-color: #1b1b1b;
+    padding: 35px 20px;
+    border-radius: 12px;
+}
+
+.about-features h3 {
+    color: #ff7629;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.about-features h4 {
+    margin-bottom: 12px;
+}
+
+.about-features p {
+    color: #aaaaaa;
+}
+
+@media (max-width: 768px) {
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+}
+/* FINANCING SECTION */
+
+.financing {
+    padding: 100px 6%;
+    background-color: #151515;
+    text-align: center;
+}
+
+.financing-content h2 {
+    font-size: 38px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.financing-content > p {
+    color: #aaaaaa;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.financing-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 45px;
+}
+
+.finance-card {
+    background-color: #222222;
+    padding: 35px 20px;
+    border-radius: 12px;
+}
+
+.finance-card h3 {
+    color: #ff7629;
+    margin-bottom: 15px;
+}
+
+.finance-card p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+.finance-btn {
+    display: inline-block;
+    background-color: #ff7629;
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+}
+
+@media (max-width: 768px) {
+    .financing-cards {
+        grid-template-columns: 1fr;
+    }
+}
+/* CONTACT SECTION */
+
+.contact {
+    padding: 100px 6%;
+    background: #111111;
+    text-align: center;
+}
+
+.contact-content h2 {
+    font-size: 38px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.contact-content p {
+    color: #aaaaaa;
+    margin-bottom: 40px;
+}
+
+.contact form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 16px;
+    background: #222222;
+    border: 1px solid #444444;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.contact button {
+    padding: 16px;
+    background: #ff7629;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact button:hover {
+    background: #d95713;
+}
+/* FOOTER */
+
+.footer {
+    background: #080808;
+    padding: 45px 6%;
+    text-align: center;
+    border-top: 1px solid #333;
+}
+
+.footer-content h3 {
+    font-size: 24px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.footer-content p {
+    color: #999;
+    margin-bottom: 25px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ff7629;
+}
+
+.footer .copyright {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 0;
+}
