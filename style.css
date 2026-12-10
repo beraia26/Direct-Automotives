@@ -397,3 +397,148 @@ nav a:hover {
     color: #777;
     margin-bottom: 0;
 }
+.about-hero {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #17202e, #080d18);
+}
+
+.about-intro {
+    max-width: 800px;
+    margin: auto;
+}
+
+.about-label {
+    color: orange;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.about-intro h1 {
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.about-intro p {
+    line-height: 1.8;
+}
+
+.about-details {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.about-details h2 {
+    margin-bottom: 25px;
+}
+
+.about-details > p {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.feature-card {
+    background: #202b3c;
+    padding: 30px 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+}
+
+.feature-card h3 {
+    color: orange;
+    font-size: 30px;
+}
+
+.feature-card h4 {
+    margin: 15px 0;
+}
+
+.feature-card p {
+    line-height: 1.6;
+}
+
+.about-button {
+    display: inline-block;
+    background: orange;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    .about-intro h1 {
+        font-size: 30px;
+    }
+}
+/* CONTACT PAGE */
+
+.contact-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.contact-info .feature-card {
+    padding: 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+}
+
+.contact-form {
+    max-width: 650px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    background: #202b40;
+    color: white;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: orange;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .contact-info {
+        grid-template-columns: 1fr;
+    }
+}
